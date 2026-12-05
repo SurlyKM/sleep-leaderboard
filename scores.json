@@ -28,34 +28,8 @@
         "resting_hr": 50,
         "body_battery_change": 48
       },
-      "weekly_avg": 84.1,
+      "weekly_avg": 83.5,
       "history": [
-        {
-          "date": "2026-11-28",
-          "score": 88,
-          "quality": "GOOD",
-          "total": 26580,
-          "total_str": "7h 23m",
-          "deep": 3180,
-          "deep_str": "53m",
-          "deep_pct": 12.0,
-          "light": 16440,
-          "light_str": "4h 34m",
-          "light_pct": 61.9,
-          "rem": 6960,
-          "rem_str": "1h 56m",
-          "rem_pct": 26.2,
-          "awake": 480,
-          "awake_str": "8m",
-          "avg_hr": 54.0,
-          "avg_hrv": 50,
-          "hrv_status": "BALANCED",
-          "avg_stress": 13.0,
-          "avg_spo2": 94.0,
-          "avg_respiration": 13.0,
-          "resting_hr": 51,
-          "body_battery_change": 63
-        },
         {
           "date": "2026-11-29",
           "score": 86,
@@ -211,8 +185,13 @@
           "avg_respiration": 13.0,
           "resting_hr": 50,
           "body_battery_change": 48
+        },
+        {
+          "date": "2026-12-05",
+          "score": null
         }
-      ]
+      ],
+      "token_error": true
     }
   ],
   "wooden_spoon": {
@@ -223,18 +202,18 @@
   },
   "longest_streak": {
     "name": "Kyle",
-    "days": 18,
+    "days": 17,
     "end_date": "2026-11-22"
   },
   "nights_won": {
     "counts": [
       {
         "name": "Kyle",
-        "nights": 29
+        "nights": 28
       }
     ],
     "no_winner": 0,
-    "days_with_data": 29
+    "days_with_data": 28
   },
   "groups": {},
   "group_awards": {},
@@ -242,6 +221,8 @@
     "Kyle": "Kyle \ud83d\udc68\ud83c\udffb\u200d\ud83d\udcbb",
     "Ben": "Ben \ud83d\udc27"
   },
-  "token_errors": [],
-  "updated_at": "2026-12-04T07:39:06"
+  "token_errors": [
+    "Kyle"
+  ],
+  "updated_at": "2026-12-05T12:05:36"
 }
