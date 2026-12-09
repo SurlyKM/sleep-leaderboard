@@ -1,6 +1,5 @@
 {
   "steps": {
-    "2026-11-11": 6288,
     "2026-11-12": 6596,
     "2026-11-13": 6969,
     "2026-11-14": 3363,
@@ -27,9 +26,17 @@
     "2026-12-05": 2496,
     "2026-12-06": 4653,
     "2026-12-07": 5937,
-    "2026-12-08": 6962
+    "2026-12-08": 8371,
+    "2026-12-09": 313
   },
   "activities": [
+    {
+      "date": "2026-12-08",
+      "type": "cycling",
+      "distance_km": 31.69,
+      "duration_s": 6376,
+      "raw_type": "mountain_biking"
+    },
     {
       "date": "2026-12-08",
       "type": "cycling",
@@ -225,14 +232,7 @@
       "distance_km": 24.91,
       "duration_s": 5775,
       "raw_type": "mountain_biking"
-    },
-    {
-      "date": "2026-11-08",
-      "type": "cycling",
-      "distance_km": 53.15,
-      "duration_s": 12305,
-      "raw_type": "mountain_biking"
     }
   ],
-  "fetched_at": "2026-12-08T17:50:31"
+  "fetched_at": "2026-12-09T14:49:01"
 }
