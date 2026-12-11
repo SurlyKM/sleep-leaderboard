@@ -2,15 +2,14 @@
   "users": [
     {
       "name": "Kyle",
-      "weekly_steps": 45093,
-      "avg_daily_steps": 6442,
+      "weekly_steps": 44361,
+      "avg_daily_steps": 6337,
       "running_km": 0,
       "running_sessions": 0,
-      "cycling_km": 251.1,
-      "cycling_sessions": 11,
+      "cycling_km": 159.0,
+      "cycling_sessions": 10,
       "swimming_km": 1.1,
-      "swimming_sessions": 1,
-      "token_error": true
+      "swimming_sessions": 1
     }
   ],
   "groups": {},
@@ -18,8 +17,6 @@
     "Kyle": "Kyle \ud83d\udc68\ud83c\udffb\u200d\ud83d\udcbb",
     "Ben": "Ben \ud83d\udc27"
   },
-  "token_errors": [
-    "Kyle"
-  ],
-  "updated_at": "2026-12-11T21:30:42"
+  "token_errors": [],
+  "updated_at": "2026-12-12T10:24:53"
 }
