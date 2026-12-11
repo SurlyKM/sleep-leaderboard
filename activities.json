@@ -9,7 +9,8 @@
       "cycling_km": 251.1,
       "cycling_sessions": 11,
       "swimming_km": 1.1,
-      "swimming_sessions": 1
+      "swimming_sessions": 1,
+      "token_error": true
     }
   ],
   "groups": {},
@@ -17,6 +18,8 @@
     "Kyle": "Kyle \ud83d\udc68\ud83c\udffb\u200d\ud83d\udcbb",
     "Ben": "Ben \ud83d\udc27"
   },
-  "token_errors": [],
-  "updated_at": "2026-12-11T20:18:04"
+  "token_errors": [
+    "Kyle"
+  ],
+  "updated_at": "2026-12-11T21:30:42"
 }
