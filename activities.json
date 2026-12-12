@@ -2,12 +2,12 @@
   "users": [
     {
       "name": "Kyle",
-      "weekly_steps": 44361,
-      "avg_daily_steps": 6337,
+      "weekly_steps": 47737,
+      "avg_daily_steps": 6820,
       "running_km": 0,
       "running_sessions": 0,
-      "cycling_km": 159.0,
-      "cycling_sessions": 10,
+      "cycling_km": 187.0,
+      "cycling_sessions": 11,
       "swimming_km": 1.1,
       "swimming_sessions": 1
     }
@@ -18,5 +18,5 @@
     "Ben": "Ben \ud83d\udc27"
   },
   "token_errors": [],
-  "updated_at": "2026-12-12T10:24:53"
+  "updated_at": "2026-12-12T20:47:45"
 }

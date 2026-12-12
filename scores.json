@@ -26,7 +26,7 @@
         "avg_spo2": 95.0,
         "avg_respiration": 12.0,
         "resting_hr": 48,
-        "body_battery_change": 42
+        "body_battery_change": 44
       },
       "weekly_avg": 84.6,
       "history": [
@@ -210,7 +210,7 @@
           "avg_spo2": 95.0,
           "avg_respiration": 12.0,
           "resting_hr": 48,
-          "body_battery_change": 42
+          "body_battery_change": 44
         }
       ]
     }
@@ -243,5 +243,5 @@
     "Ben": "Ben \ud83d\udc27"
   },
   "token_errors": [],
-  "updated_at": "2026-12-12T10:24:53"
+  "updated_at": "2026-12-12T20:47:45"
 }
