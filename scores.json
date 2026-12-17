@@ -3,32 +3,32 @@
     {
       "name": "Kyle",
       "latest": {
-        "date": "2026-12-16",
-        "score": 82,
-        "quality": "GOOD",
-        "total": 28140,
-        "total_str": "7h 49m",
-        "deep": 4620,
-        "deep_str": "1h 17m",
-        "deep_pct": 16.4,
-        "light": 20220,
-        "light_str": "5h 37m",
-        "light_pct": 71.9,
-        "rem": 3300,
-        "rem_str": "55m",
-        "rem_pct": 11.7,
-        "awake": 1860,
-        "awake_str": "31m",
-        "avg_hr": 58.0,
+        "date": "2026-12-17",
+        "score": 76,
+        "quality": "FAIR",
+        "total": 25140,
+        "total_str": "6h 59m",
+        "deep": 2640,
+        "deep_str": "44m",
+        "deep_pct": 10.5,
+        "light": 18960,
+        "light_str": "5h 16m",
+        "light_pct": 75.4,
+        "rem": 3540,
+        "rem_str": "59m",
+        "rem_pct": 14.1,
+        "awake": 780,
+        "awake_str": "13m",
+        "avg_hr": 57.0,
         "avg_hrv": 41,
         "hrv_status": "BALANCED",
-        "avg_stress": 18.0,
+        "avg_stress": 25.0,
         "avg_spo2": 96.0,
-        "avg_respiration": 14.0,
-        "resting_hr": 53,
-        "body_battery_change": 49
+        "avg_respiration": 13.0,
+        "resting_hr": 51,
+        "body_battery_change": 55
       },
-      "weekly_avg": 84.2,
+      "weekly_avg": 83.0,
       "history": [
         {
           "date": "2026-12-11",
@@ -184,14 +184,35 @@
           "avg_spo2": 96.0,
           "avg_respiration": 14.0,
           "resting_hr": 53,
-          "body_battery_change": 49
+          "body_battery_change": 52
         },
         {
           "date": "2026-12-17",
-          "score": null
+          "score": 76,
+          "quality": "FAIR",
+          "total": 25140,
+          "total_str": "6h 59m",
+          "deep": 2640,
+          "deep_str": "44m",
+          "deep_pct": 10.5,
+          "light": 18960,
+          "light_str": "5h 16m",
+          "light_pct": 75.4,
+          "rem": 3540,
+          "rem_str": "59m",
+          "rem_pct": 14.1,
+          "awake": 780,
+          "awake_str": "13m",
+          "avg_hr": 57.0,
+          "avg_hrv": 41,
+          "hrv_status": "BALANCED",
+          "avg_stress": 25.0,
+          "avg_spo2": 96.0,
+          "avg_respiration": 13.0,
+          "resting_hr": 51,
+          "body_battery_change": 55
         }
-      ],
-      "token_error": true
+      ]
     }
   ],
   "wooden_spoon": {
@@ -202,18 +223,18 @@
   },
   "longest_streak": {
     "name": "Kyle",
-    "days": 23,
-    "end_date": "2026-12-16"
+    "days": 24,
+    "end_date": "2026-12-17"
   },
   "nights_won": {
     "counts": [
       {
         "name": "Kyle",
-        "nights": 28
+        "nights": 29
       }
     ],
     "no_winner": 0,
-    "days_with_data": 28
+    "days_with_data": 29
   },
   "groups": {},
   "group_awards": {},
@@ -221,8 +242,6 @@
     "Kyle": "Kyle \ud83d\udc68\ud83c\udffb\u200d\ud83d\udcbb",
     "Ben": "Ben \ud83d\udc27"
   },
-  "token_errors": [
-    "Kyle"
-  ],
-  "updated_at": "2026-12-17T11:23:51"
+  "token_errors": [],
+  "updated_at": "2026-12-17T12:31:10"
 }
