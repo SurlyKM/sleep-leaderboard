@@ -27,9 +27,16 @@
     "2026-12-18": 5970,
     "2026-12-19": 3295,
     "2026-12-20": 3996,
-    "2026-12-21": 233
+    "2026-12-21": 1564
   },
   "activities": [
+    {
+      "date": "2026-12-21",
+      "type": "cycling",
+      "distance_km": 22.05,
+      "duration_s": 5642,
+      "raw_type": "mountain_biking"
+    },
     {
       "date": "2026-12-20",
       "type": "cycling",
@@ -283,5 +290,5 @@
       "raw_type": "mountain_biking"
     }
   ],
-  "fetched_at": "2026-12-21T08:47:48"
+  "fetched_at": "2026-12-21T10:45:39"
 }
