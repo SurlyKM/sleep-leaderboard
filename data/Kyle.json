@@ -1,31 +1,5 @@
 {
   "history": {
-    "2026-11-22": {
-      "date": "2026-11-22",
-      "score": 64,
-      "quality": "FAIR",
-      "total": 21120,
-      "total_str": "5h 52m",
-      "deep": 3000,
-      "deep_str": "50m",
-      "deep_pct": 14.2,
-      "light": 16920,
-      "light_str": "4h 42m",
-      "light_pct": 80.1,
-      "rem": 1200,
-      "rem_str": "20m",
-      "rem_pct": 5.7,
-      "awake": 960,
-      "awake_str": "16m",
-      "avg_hr": 59.0,
-      "avg_hrv": 56,
-      "hrv_status": "UNBALANCED",
-      "avg_stress": 14.0,
-      "avg_spo2": 95.0,
-      "avg_respiration": 12.0,
-      "resting_hr": 54,
-      "body_battery_change": 61
-    },
     "2026-11-24": {
       "date": "2026-11-24",
       "score": 75,
@@ -778,8 +752,34 @@
       "avg_spo2": 96.0,
       "avg_respiration": 13.0,
       "resting_hr": 48,
-      "body_battery_change": 54
+      "body_battery_change": 62
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "score": 85,
+      "quality": "GOOD",
+      "total": 26640,
+      "total_str": "7h 24m",
+      "deep": 6000,
+      "deep_str": "1h 40m",
+      "deep_pct": 22.5,
+      "light": 16800,
+      "light_str": "4h 40m",
+      "light_pct": 63.1,
+      "rem": 3840,
+      "rem_str": "1h 4m",
+      "rem_pct": 14.4,
+      "awake": 1080,
+      "awake_str": "18m",
+      "avg_hr": 52.0,
+      "avg_hrv": 55,
+      "hrv_status": "BALANCED",
+      "avg_stress": 12.0,
+      "avg_spo2": 96.0,
+      "avg_respiration": 12.0,
+      "resting_hr": 48,
+      "body_battery_change": 49
     }
   },
-  "fetched_at": "2026-12-22T13:17:44"
+  "fetched_at": "2026-12-23T10:22:56"
 }
