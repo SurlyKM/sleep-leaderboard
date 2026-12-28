@@ -778,8 +778,34 @@
       "avg_spo2": 96.0,
       "avg_respiration": 13.0,
       "resting_hr": 50,
-      "body_battery_change": 55
+      "body_battery_change": 71
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "score": 91,
+      "quality": "EXCELLENT",
+      "total": 32280,
+      "total_str": "8h 58m",
+      "deep": 4800,
+      "deep_str": "1h 20m",
+      "deep_pct": 14.9,
+      "light": 21060,
+      "light_str": "5h 51m",
+      "light_pct": 65.2,
+      "rem": 6420,
+      "rem_str": "1h 47m",
+      "rem_pct": 19.9,
+      "awake": 300,
+      "awake_str": "5m",
+      "avg_hr": 54.0,
+      "avg_hrv": 51,
+      "hrv_status": "BALANCED",
+      "avg_stress": 16.0,
+      "avg_spo2": 94.0,
+      "avg_respiration": 13.0,
+      "resting_hr": 50,
+      "body_battery_change": 54
     }
   },
-  "fetched_at": "2026-12-28T09:30:24"
+  "fetched_at": "2026-12-28T11:08:00"
 }
