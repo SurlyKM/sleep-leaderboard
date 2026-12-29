@@ -28,34 +28,8 @@
         "resting_hr": 51,
         "body_battery_change": 48
       },
-      "weekly_avg": 88.4,
+      "weekly_avg": 89.0,
       "history": [
-        {
-          "date": "2026-12-23",
-          "score": 85,
-          "quality": "GOOD",
-          "total": 26640,
-          "total_str": "7h 24m",
-          "deep": 6000,
-          "deep_str": "1h 40m",
-          "deep_pct": 22.5,
-          "light": 16800,
-          "light_str": "4h 40m",
-          "light_pct": 63.1,
-          "rem": 3840,
-          "rem_str": "1h 4m",
-          "rem_pct": 14.4,
-          "awake": 1080,
-          "awake_str": "18m",
-          "avg_hr": 52.0,
-          "avg_hrv": 55,
-          "hrv_status": "BALANCED",
-          "avg_stress": 12.0,
-          "avg_spo2": 96.0,
-          "avg_respiration": 12.0,
-          "resting_hr": 48,
-          "body_battery_change": 53
-        },
         {
           "date": "2026-12-24",
           "score": 83,
@@ -211,6 +185,10 @@
           "avg_respiration": 13.0,
           "resting_hr": 51,
           "body_battery_change": 48
+        },
+        {
+          "date": "2026-12-30",
+          "score": null
         }
       ]
     }
@@ -223,18 +201,18 @@
   },
   "longest_streak": {
     "name": "Kyle",
-    "days": 30,
+    "days": 29,
     "end_date": "2026-12-29"
   },
   "nights_won": {
     "counts": [
       {
         "name": "Kyle",
-        "nights": 30
+        "nights": 29
       }
     ],
     "no_winner": 0,
-    "days_with_data": 30
+    "days_with_data": 29
   },
   "groups": {},
   "group_awards": {},
@@ -243,5 +221,5 @@
     "Ben": "Ben \ud83d\udc27"
   },
   "token_errors": [],
-  "updated_at": "2026-12-29T14:08:19"
+  "updated_at": "2026-12-30T10:47:50"
 }
