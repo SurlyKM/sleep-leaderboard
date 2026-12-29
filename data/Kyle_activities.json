@@ -1,6 +1,5 @@
 {
   "steps": {
-    "2026-12-01": 4090,
     "2026-12-02": 6713,
     "2026-12-03": 9122,
     "2026-12-04": 3301,
@@ -27,9 +26,17 @@
     "2026-12-25": 4403,
     "2026-12-26": 4256,
     "2026-12-27": 12909,
-    "2026-12-28": 343
+    "2026-12-28": 8025,
+    "2026-12-29": 1253
   },
   "activities": [
+    {
+      "date": "2026-12-28",
+      "type": "swimming",
+      "distance_km": 0.07,
+      "duration_s": 232,
+      "raw_type": "open_water_swimming"
+    },
     {
       "date": "2026-12-23",
       "type": "cycling",
@@ -260,14 +267,7 @@
       "distance_km": 29.47,
       "duration_s": 6298,
       "raw_type": "mountain_biking"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "cycling",
-      "distance_km": 19.03,
-      "duration_s": 4629,
-      "raw_type": "mountain_biking"
     }
   ],
-  "fetched_at": "2026-12-28T11:08:01"
+  "fetched_at": "2026-12-29T12:59:37"
 }
