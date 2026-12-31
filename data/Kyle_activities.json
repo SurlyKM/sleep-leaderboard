@@ -1,6 +1,5 @@
 {
   "steps": {
-    "2026-12-04": 3301,
     "2026-12-05": 2496,
     "2026-12-06": 4653,
     "2026-12-07": 5937,
@@ -238,21 +237,7 @@
       "distance_km": 26.78,
       "duration_s": 3607,
       "raw_type": "road_biking"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "cycling",
-      "distance_km": 15.12,
-      "duration_s": 3736,
-      "raw_type": "mountain_biking"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "cycling",
-      "distance_km": 34.43,
-      "duration_s": 4923,
-      "raw_type": "road_biking"
     }
   ],
-  "fetched_at": "2026-12-31T12:14:16"
+  "fetched_at": "2027-01-01T10:45:48"
 }
